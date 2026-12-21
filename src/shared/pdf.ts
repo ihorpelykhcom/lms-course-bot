@@ -73,7 +73,7 @@ export function buildCertificatePdf(data: CertificateData): Uint8Array {
     `BT /F1 12 Tf 72 98 Td (Issued: ${escapePdfString(toPdfAscii(data.completionDate, 32))}) Tj ET`,
     `BT /F2 12 Tf 545 98 Td (Code: ${escapePdfString(toPdfAscii(data.code, 32))}) Tj ET`,
     '0.50 0.55 0.62 rg',
-    centeredText('F1', 10, 62, 'Verified by SkillFlow Academy LMS - portfolio author: ihorpelykh'),
+    centeredText('F1', 10, 62, 'Verified by SkillFlow Academy LMS'),
   ];
 
   const stream = contentLines.join('\n');
