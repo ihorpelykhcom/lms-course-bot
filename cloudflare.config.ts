@@ -10,6 +10,7 @@ export default defineConfig({
     name: 'lms-course-bot',
     entrypoint: './src/worker-api.ts',
     compatibilityFlags: ['nodejs_compat'],
+    workersDev: true,
     compatibilityDate: '2026-12-06',
     ...(botDomain ? { domains: [botDomain] } : {}),
     triggers: [triggers.scheduled({ schedule: '0 * * * *' })],
